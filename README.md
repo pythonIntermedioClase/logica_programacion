@@ -250,6 +250,65 @@ README.md
 > Si una persona nueva llegara a tu proyecto dentro de tres meses, ¿qué necesitaría encontrar para empezar a trabajar sin pedirte explicaciones?
 
 ---
+## 0. Configuración inicial
+
+### Abrir el Codespace del proyecto
+
+Tu repositorio de la sesión está en GitHub Classroom. Para abrirlo en
+Codespaces:
+
+1. Ve a [github.com](https://github.com) e inicia sesión.
+2. Abre el repositorio que te asignó el instructor. El nombre empieza con
+   `sesion-02-`.
+3. Haz clic en el botón verde **Code**, luego en la pestaña **Codespaces**.
+4. Haz clic en **Create codespace on main**.
+
+GitHub abrirá un VS Code en el navegador conectado a una máquina virtual con
+Ubuntu 24.04 y Python 3.12 ya instalados. La primera vez puede tomar hasta
+un minuto mientras se prepara el entorno.
+
+> Si ya creaste un Codespace en una sesión anterior y aparece en la lista,
+> haz clic en los tres puntos (`…`) junto a su nombre y selecciona **Open in
+> browser** para retomarlo. No crees uno nuevo si ya tienes uno activo.
+
+---
+
+### Instalar las extensiones de Python
+
+La primera vez que abras el Codespace, VS Code puede no tener las extensiones
+de Python activas. Para instalarlas:
+
+1. Haz clic en el ícono de extensiones en la barra lateral izquierda
+   (cuatro cuadrados) o presiona `Ctrl+Shift+X`.
+2. Busca **Python** e instala la extensión de **Microsoft** (la que tiene
+   el símbolo de verificación azul).
+3. Busca **Pylance** e instálala también. Pylance activa el autocompletado
+   inteligente y el subrayado de errores mientras escribes.
+
+Cuando VS Code detecte que el repositorio tiene archivos `.py`, puede
+mostrarte una notificación en la esquina inferior derecha sugiriendo instalar
+las extensiones automáticamente. Si aparece, acepta.
+
+> **Verificación:** abre `src/utils.py`. Si el nombre de las funciones
+> aparece con color de sintaxis y al pasar el cursor sobre una función ves
+> su docstring, las extensiones están activas.
+
+---
+
+### Verificar que el proyecto corre
+
+Abre la terminal integrada de VS Code con `` Ctrl+` `` y ejecuta:
+
+```bash
+python main.py
+```
+
+El menú aparece con nueve opciones. Por ahora todas muestran su encabezado
+pero no producen salida, porque los cuerpos están comentados. Eso es lo
+esperado.
+
+---
+
 ## Python como lenguaje
 
 ### Un lenguaje interpretado
@@ -361,7 +420,7 @@ En este proyecto, los `# TODO` indican opciones del menú que ya están planeada
 Usar `TODO` ayuda a trabajar por etapas: primero se deja preparada la estructura general y luego se completa la lógica paso a paso.
 
 ---
----
+
 
 En esta sesión construyes las funciones del proyecto de análisis tributario. Partes de valores simples — números y cadenas de texto — y avanzas hasta estructuras de datos completas. Al final de la sesión, el menú interactivo del proyecto tendrá todas sus opciones funcionando.
 
@@ -372,18 +431,6 @@ En esta sesión construyes las funciones del proyecto de análisis tributario. P
 * ejecutar `python main.py` y verificar la salida. 
 Cada vez que una sección queda completa, add, commit y push
 
----
-
-## 0. Configuración inicial
-
-Verifica que el menú corre antes de empezar. Para este proyecto no necesitamos librerías especiales
-por lo que no es necesario activar el ambiente virtual ni instalar ninguna librería del requirements.txt
-
-```bash
-python main.py
-```
-
-El menú aparececon nueve opciones. Por ahora todas muestran su encabezado pero no producen salida, porque los cuerpos están comentados. Eso es lo esperado.
 
 ---
 
